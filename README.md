@@ -16,9 +16,9 @@ Source-Available / Restricted Public License based on PMP-BsSL 1.1. Permits unmo
 
 ## Available Formats (`1.1`)
 
-| Language | Formats | Storage URL Prefix |
+| Language | Formats | URL Prefix |
 | --- | --- | --- |
-| `en-US` (canonical) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://storage.progmasoft.com/license/en-us/pmp-nd-bssl/1.1/` |
-| `fr-FR` (official translation) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://storage.progmasoft.com/license/fr-fr/pmp-nd-bssl/1.1/` |
+| `en-US` (canonical) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://progmasoft.github.io/pmp-nd-bssl/` |
+| `fr-FR` (official translation) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://progmasoft.github.io/pmp-nd-bssl/fr-fr/` |
 
 See [README.fr.md](README.fr.md) for the French overview.
